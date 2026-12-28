@@ -25,9 +25,7 @@ createRoot(document.getElementById("root")).render(
           <NavLink to="/history"><span className="nav-icon">◷</span> Review history</NavLink>
         </nav>
         <div className="sidebar-bottom">
-          <div className="sidebar-tip"><span className="tip-spark">✦</span><b>Ship with confidence</b><p>Catch issues early and keep your codebase healthy.</p></div>
           <button className="logout-button" onClick={() => { localStorage.removeItem("token"); window.location.reload(); }}><span className="nav-icon">↪</span> Sign out</button>
-          <div className="user-chip"><div className="avatar">R</div><div><b>Review workspace</b><small>Owner account</small></div><span className="user-dots">···</span></div>
         </div>
       </aside>
       <div className="main-column">
