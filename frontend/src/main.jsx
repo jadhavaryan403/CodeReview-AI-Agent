@@ -29,7 +29,7 @@ createRoot(document.getElementById("root")).render(
         </div>
       </aside>
       <div className="main-column">
-        <header className="topbar"><div><span className="topbar-label">WORKSPACE</span><span className="topbar-divider">/</span><span className="topbar-current">Code reviews</span></div><div className="topbar-right"><span className="status-dot" /> All systems operational <span className="topbar-avatar">R</span></div></header>
+        <header className="topbar"><div><span className="topbar-current">Code reviews</span></div><div className="topbar-right"><span className="status-dot" /> All systems operational <span className="topbar-avatar">R</span></div></header>
         <main className="page-content">
         <Routes>
           <Route path="/" element={<Dashboard />} />
